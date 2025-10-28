@@ -133,6 +133,7 @@ class MGsQueue
         for (int n = 0; n < s; n++)
             sum += Math.Pow(lambda / mu, n) / Factorial(n);
 
+
         double last = Math.Pow(lambda / mu, s) / (Factorial(s) * (1 - rho));
         return 1 / (sum + last);
     }
